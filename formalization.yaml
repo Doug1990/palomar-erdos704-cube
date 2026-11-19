@@ -9,7 +9,7 @@ project:
     with k <= (2 + sqrt n)^n, by colouring R^n with the residues of the cube indices floor(t * x_i)
     modulo t + 1, where t = floor(sqrt n) + 1. In particular its chromatic number is finite.
   authors:
-    - "Claude (Anthropic)"
+    - "Doug1990 (GitHub)"
   license: "Apache-2.0"
   responsible_maintainers:
     - "Doug1990 (GitHub)"
